@@ -1,33 +1,33 @@
 class Cov < Formula
   desc "Kanopi Covenant CLI"
   homepage "https://kanopi-dev.com"
-  version "1.0.11"
+  version "1.0.12"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://downloads.kanopicover.io/cli/cov-v1.0.11/cov-aarch64-apple-darwin.tar.xz"
-      sha256 "081dffdfc99562d0d4082a71952fe560b6f4b37a3f4bff5d55c982802550d111"
-      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.11/cov-aarch64-apple-darwin.tar.xz"
-      sha256 "081dffdfc99562d0d4082a71952fe560b6f4b37a3f4bff5d55c982802550d111"
+      url "https://downloads.kanopicover.io/cli/cov-v1.0.12/cov-aarch64-apple-darwin.tar.xz"
+      sha256 "9ce14e715777b513f85425bdec4dbb954c160d1cb0af72c662f8a0baf5986e09"
+      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.12/cov-aarch64-apple-darwin.tar.xz"
+      sha256 "9ce14e715777b513f85425bdec4dbb954c160d1cb0af72c662f8a0baf5986e09"
     end
     if Hardware::CPU.intel?
-      url "https://downloads.kanopicover.io/cli/cov-v1.0.11/cov-x86_64-apple-darwin.tar.xz"
-      sha256 "de920739fb96554055e8cd5ee5839a03c147be8bcc2644b9564fa9a0d5352543"
-      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.11/cov-x86_64-apple-darwin.tar.xz"
-      sha256 "de920739fb96554055e8cd5ee5839a03c147be8bcc2644b9564fa9a0d5352543"
+      url "https://downloads.kanopicover.io/cli/cov-v1.0.12/cov-x86_64-apple-darwin.tar.xz"
+      sha256 "57bde9c7665b014faff78d828c59bf800f5a441182820928e1905cfbde644b8a"
+      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.12/cov-x86_64-apple-darwin.tar.xz"
+      sha256 "57bde9c7665b014faff78d828c59bf800f5a441182820928e1905cfbde644b8a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://downloads.kanopicover.io/cli/cov-v1.0.11/cov-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ff401a232d779cba479255264a116c73cdb2412842bcf282e410317fe1beac7b"
-      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.11/cov-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ff401a232d779cba479255264a116c73cdb2412842bcf282e410317fe1beac7b"
+      url "https://downloads.kanopicover.io/cli/cov-v1.0.12/cov-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12ace598ed16a8702c3d4ae5d521f114e7b96f4e4a2113fc4447e9d1ae360c66"
+      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.12/cov-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12ace598ed16a8702c3d4ae5d521f114e7b96f4e4a2113fc4447e9d1ae360c66"
     end
     if Hardware::CPU.intel?
-      url "https://downloads.kanopicover.io/cli/cov-v1.0.11/cov-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e12da5538028135043fa30a4058025095c514d24c3a028985e9cb785f02fca20"
-      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.11/cov-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e12da5538028135043fa30a4058025095c514d24c3a028985e9cb785f02fca20"
+      url "https://downloads.kanopicover.io/cli/cov-v1.0.12/cov-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fcebdebdcbd77a488689c4e607080bb9395ff0d117ac76c4ecd791a7f7db139a"
+      mirror "https://github.com/kanopicover/covenant/releases/download/cov-v1.0.12/cov-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fcebdebdcbd77a488689c4e607080bb9395ff0d117ac76c4ecd791a7f7db139a"
     end
   end
   license "UNLICENSED"
